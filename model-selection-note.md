@@ -4,7 +4,7 @@
 **Author:** Tatiana Svyrydiuk — EPAM
 **Project:** Qlik Cloud data pipeline development
 **Task:** Convert raw datetime strings (e.g., "2023-12-01 02:41:41.0000000 +00:00") to ISO date format ("YYYY-MM-DD") inside a Qlik Cloud loading script.
-**Committed location:** C:\Users\Tatiana_Svyrydiuk\model-selection-note.md
+**Committed location:** https://github.com/tatianasvyrydiuk/AI_run_26/blob/50dc36d2721c1964767e39113b0ea1e733a7e069/model-selection-note.md
 
 ---
 
