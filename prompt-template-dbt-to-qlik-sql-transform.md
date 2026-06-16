@@ -2,10 +2,11 @@
 
 **Date:** 2026-06-16
 **Author:** Tatiana Svyrydiuk — Data Engineer / EPAM
-**Project:** [Project name — omit client-confidential details per project policy]
+**Project:** PTVG-DWH
 **Model:** Claude via DIAL
 **DIAL location:** https://chat.lab.epam.com/share/R9JZw7EhKujbBt68CZYEPNucrgP8yXTzsoYSVzhQa8CQvhrtdecxody1RHorbxK3R5YD7EaemYqLCeRRJCnP3hxu1Y8qpTFzxCbSaqP86kp6Ueui5pUhYkA8rkpcjVc83Y2PCnffF2toVHrwyreUhYMhM
-**Committed location:** [Repo path]
+**Committed location:** [[Repo path]](https://github.com/tatianasvyrydiuk/AI_run_26/blob/3a76ccb792e4b65d647f624eef5d1b9a03acd110/prompt-template-dbt-to-qlik-sql-transform.md
+)
 
 ---
 
